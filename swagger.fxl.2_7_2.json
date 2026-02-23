@@ -2421,6 +2421,14 @@
           "format": "byte",
           "description": "Base64 encoded document. Accepts PDF, MSG, TIFF, JPG."
         },
+        "fileName": {
+          "type": "string",
+          "description": "Required if fileData is provided. Name of the document with extension. Eg. invoice.pdf"
+        }, 
+        "fileType": {
+          "type": "string",
+          "description": "Required if fileData is provided. List of values from D365 Organization administration - Document management - Document management parameters - File types."
+        },        
         "fXLImportId": {
           "type": "string"
         },
