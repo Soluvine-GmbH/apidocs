@@ -1,9 +1,9 @@
 {
   "swagger": "2.0",
   "info": {
-    "description": "This is documentation for FlexxWare API from Soluvine GmbH.  You can find out more about Soluvine solutions at [https://soluvine.com/flexxlink](https://soluvine.com/flexxlink).  </br> The FlexxWare API is using REST API to define its endpoints. This page also provides sample Authorization information and sample responses to each API endpoint.",
+    "description": "REST API for archiving, scanning, and indexing documents in Microsoft Dynamics 365 Finance & Supply Chain Management.",
     "version": "3.3.8.0",
-    "title": "FlexxWare for Dynamics 365 Finance and Operations",
+    "title": "FlexxStore for Dynamics 365 Finance & SCM",
     "termsOfService": "https://soluvine.com/",
     "contact": {
       "email": "flexx@soluvine.com"
@@ -159,56 +159,6 @@
             "description": "successful operation",
             "schema": {
               "$ref": "#/definitions/ApiResponse"
-            }
-          },
-          "400": {
-            "description": "bad request structure",
-            "schema": {
-              "$ref": "#/definitions/Api400Response"
-            }
-          },
-          "404": {
-            "description": "not found"
-          },
-          "500": {
-            "description": "internal server error",
-            "schema": {
-              "$ref": "#/definitions/Api500Response"
-            }
-          }
-        }
-      }
-    },
-    "/FXLInboundServices/FXLIntegrationStatusLogService/getStatus": {
-      "post": {
-        "tags": [
-          "Status log interface"
-        ],
-        "summary": "Retrieve status and log information of a FlexxLink message.",
-        "description": "",
-        "operationId": "getStaus",
-        "consumes": [
-          "application/json"
-        ],
-        "produces": [
-          "application/json"
-        ],
-        "parameters": [
-          {
-            "in": "body",
-            "name": "body",
-            "description": "Retrieves status and log information of a FlexxLink message.",
-            "schema": {
-              "$ref": "#/definitions/GetStatus"
-            },
-            "required": true
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "successful operation",
-            "schema": {
-              "$ref": "#/definitions/ApiStatusResponse"
             }
           },
           "400": {
