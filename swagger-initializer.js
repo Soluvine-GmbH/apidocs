@@ -4,7 +4,8 @@ window.onload = function() {
   // the following lines will be replaced by docker/configurator, when it runs in a docker-container
   window.ui = SwaggerUIBundle({
 	urls: [
-		{url: "https://apidocs.soluvine.com/swagger.fxl.2_8_1.json", name: "FXL 2.8.1.0 and above"},	
+		{url: "https://apidocs.soluvine.com/swagger.fxl.2_8_4.json", name: "FXL 2.8.4.0 and above"},	
+		{url: "https://apidocs.soluvine.com/swagger.fxl.2_8_1.json", name: "FXL 2.8.1.0 to 2.8.3.0"},	
 		{url: "https://apidocs.soluvine.com/swagger.fxl.2_7_2.json", name: "FXL 2.7.2.0 to 2.8.0"},	
 		{url: "https://apidocs.soluvine.com/swagger.fxl.2_7_0.json", name: "FXL 2.7.0.0 and 2.7.1.0"},	
 		{url: "https://apidocs.soluvine.com/swagger.fxl.2_6_9.json", name: "FXL 2.6.9.0"},	
